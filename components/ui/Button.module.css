@@ -1,0 +1,75 @@
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius);
+    font-weight: 600;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    position: relative;
+    overflow: hidden;
+}
+
+.primary {
+    background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+    color: hsl(var(--primary-foreground));
+    box-shadow: 0 4px 14px 0 rgba(251, 191, 36, 0.39);
+}
+
+.primary:hover {
+    box-shadow: 0 6px 20px rgba(251, 191, 36, 0.5);
+    filter: brightness(1.1);
+    transform: translateY(-1px);
+}
+
+.secondary {
+    background: rgba(251, 191, 36, 0.15);
+    color: hsl(var(--foreground));
+    border: 2px solid rgba(251, 191, 36, 0.4);
+}
+
+.secondary:hover {
+    background: rgba(251, 191, 36, 0.25);
+    border-color: rgba(251, 191, 36, 0.6);
+}
+
+.ghost {
+    background: transparent;
+    color: hsl(var(--foreground));
+}
+
+.ghost:hover {
+    background: rgba(251, 191, 36, 0.1);
+}
+
+.sm {
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+}
+
+.md {
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+}
+
+.lg {
+    padding: 1rem 2rem;
+    font-size: 1.125rem;
+}
+
+.loader {
+    width: 1rem;
+    height: 1rem;
+    border: 2px solid currentColor;
+    border-right-color: transparent;
+    border-radius: 50%;
+    animation: spin 0.75s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
